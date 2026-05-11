@@ -1,0 +1,923 @@
+<!DOCTYPE html><html lang="ar" class=" js svg inlinesvg"><head>
+    <base href="https://atyaf.co/ar/">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimal-ui ,user-scalable=no">
+    <meta property="og:image" content="https://atyaf.co/ar/atyafcover.png">
+    <meta property="og:url" content="https://atyaf.co/ar/">
+    <meta property="og:title" content="أطياف | تصميم وبرمجة مواقع إنترنت، تطبيقات ">
+    <meta property="og:description" content="شركة أطياف، تصميم وبرمجة مواقع إنترنت وتطبيقات موبايل، وحلول التسويق والإعلام الإلكتروني وتكنولوجيا المعلومات">
+
+    <title>أطياف | تصميم وتطوير أنظمة وتطبيقات رقمية</title>
+    <meta name="author" content="atyaf.co">
+    <meta name="description" content="شركة أطياف للتكنولوجيا ، لتصميم وبرمجة وتطوير وتشغيل حلول التحول والتشغيل الرقمي الذكي">
+    <meta name="keywords" content="web, host, design, develop, cms, responsive, security, crm, php, mobile app, CSS, استضافة, marketing, تصميم ,برمجة, تطوير, ويب, انترنت, مواقع, موقع, اعلام, إلكتروني, media, Social">
+    <!-- Media -->
+    <link rel="icon" href="favicon.ico?v=2">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat|Open+Sans:400,600,700" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link href="css/jquery-ui.css" rel="stylesheet">
+    <link href="css/normalize.css" rel="stylesheet">
+    <link href="css/layout.css" rel="stylesheet">
+    <link href="css/ar.css" rel="stylesheet">
+
+    <!-- Javascript -->
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-J65PW7ZWW1&amp;cx=c&amp;_slc=1"></script><script id="facebook-jssdk" src="https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js"></script><script async="" src="//www.google-analytics.com/analytics.js"></script><script src="js/jquery-2.0.2.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/functions-ar.js"></script>
+
+    <!-- Assists -->
+    <script src="js/jquery.transit.min.js"></script>
+    <script src="js/modernizr.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/parallax.js"></script>
+
+</head>
+
+<body style="">
+
+<div class="unload" style="display: none;">
+    <div class="flex_set">
+        <div class="flex_content">
+            <div class="loader_container">
+                <div class="loader"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="social_set full_bg">
+
+    <div class="flex_set">
+
+        <div class="flex_content">
+
+            <div class="social_box _y">
+
+                <a href="http://facebook.com/atyaf" class="fb" target="_blank">
+                    <i class="_y"></i>
+                    <span class="_y">Facebook</span>
+                </a>
+
+                <a href="http://twitter.com/atyafco" class="tw" target="_blank">
+                    <i class="_y"></i>
+                    <span class="_y">Twitter</span>
+                </a>
+
+                <a href="http://linkedin.com/company/atyaf-for-technology" class="in" target="_blank">
+                    <i class="_y"></i>
+                    <span class="_y">Linkedin</span>
+                </a>
+
+                <a href="https://www.instagram.com/atyafco/" class="insta" target="_blank">
+                    <i class="_y"></i>
+                    <span class="_y">Instagram</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="m_side">
+    <i></i>
+
+    <div class="m_logo">
+        <a href="javascript:void(0)" data-id="home"></a>
+        <i></i>
+    </div>
+
+    <div class="m_icon">
+        <div class="lines"></div>
+    </div>
+
+    <div class="m_lang">
+        <div class="lang_options">
+            <a href="/ar" class="circle">AR</a>
+            <a href="/en" class="circle">EN</a>
+        </div>
+        <div class="lang_icon circle"></div>
+    </div>
+
+    <div class="m_social circle"></div>
+</div>
+
+<div class="menu">
+
+    <div class="btn menu_btn _x link" data-id="services">
+        <i></i>
+        <span>إبدأ مشروعك</span>
+    </div>
+    <script>
+        var changeUrl = function (name) {
+            name = '#!' + name;
+            window.location.href = 'https://atyaf.co/ar/' + name;
+        };
+
+        $(document).ready(function () {
+            var url = window.location.href;
+            url = url.split('#!');
+            if (url.length > 1) {
+                url = url[1];
+                $('a[data-id="' + url + '"]').trigger('click');
+            }
+        });
+    </script>
+    <div class="menu_links">
+        <a class="_x link" href="#!" data-id="home">الصفحة الرئيسية</a>
+        <a class="_x link" href="javascript:changeUrl('services')" data-id="services">خدماتنا</a>
+        <a class="_x link" href="javascript:changeUrl('projects')" data-id="projects">من أعمالنا</a>
+        <a class="_x link" href="/ar/hosting" data-id="contact">عروض إستضافة المواقع</a>
+        <a class="_x link" href="javascript:changeUrl('o2cms')" data-id="o2cms">نظام إدارة المحتوى - أكسجين</a>
+        <a class="_x link" href="https://console.atyaf.co" target="_blank" data-id="home">مركز خدمة الزبائن</a>
+        <a class="_x link" href="javascript:changeUrl('gallery')" data-id="gallery">أطياف بالصورة</a>
+        <a class="_x link" href="javascript:changeUrl('contact')" data-id="contact">تواصل معنا</a>
+        
+    </div>
+
+</div>
+
+<div id="site">
+
+    <div class="section full_bg" id="home" style="display: block;">
+
+        <div class="main_visual full_bg">
+					<span>
+						<i style="transition: transform 1666.67ms cubic-bezier(0.645, 0.045, 0.355, 1); transform: translate(0px, -100%);"></i>
+					</span>
+
+            <span>
+						<i></i>
+					</span>
+
+            <span>
+						<i></i>
+					</span>
+
+            <span>
+						<i></i>
+					</span>
+        </div>
+
+        <div class="flex_set">
+
+            <div class="flex_content">
+
+                <div class="main_logo _y _out" style="transition: transform 1666.67ms cubic-bezier(0.645, 0.045, 0.355, 1), opacity 1666.67ms cubic-bezier(0.645, 0.045, 0.355, 1); transform: translate(0px, 0px); opacity: 1;"></div>
+
+                <h1 class="_out"><i style="opacity: 1;"><span>شريكك </span><span></span></i> 
+                    <span style="opacity: 0.737856;">التكنولوجي </span><span style="opacity: 0.553108;">للحلول </span><span style="opacity: 0.6519;">الرقمية</span><span style="opacity: 0.737856;"></span><span style="opacity: 0.442738;">..</span>
+                </h1>
+                <h1 class="_out"><span style="opacity: 0.6519;">تصميم، </span><span style="opacity: 0.553108;">تطوير، </span><i style="opacity: 1;"><span>دعم وتشغيل!</span></i> 
+                </h1>
+
+                <div class="btn main_btn _y _out">
+                    <i></i>
+                    <span>ابدأ الآن</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="section full_bg" id="services">
+
+        <div class="srv_bg full_bg">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+        </div>
+
+        <div class="srv_row">
+
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon app_design">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">تطبيقات الموبايل</div>
+                    <div class="srv_details">تصميم وتطوير تطبيقات هواتف محمولة احترافية وتتبع أحدث مستويات التقنية،
+                        لتحقيق الأهداف من تقديم الخدمات والوصول عبر أجهزة الموبايل.
+                    </div>
+                </div>
+            </div>
+
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon graphic_design">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">التصميم الجرافيكي</div>
+                    <div class="srv_details">نرسم لزبوننا التصاميم التي تعبر عنه بحقيقة وتجذب له لفت الإنتباه وإبداع
+                        الظهور بالمشهد الأفضل بين الجميع!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="srv_row">
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon web_design">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">مواقع الإنترنت</div>
+                    <div class="srv_details">نعبر عنكم بتصميم واجهات صفحات ويب رفيعة الذوق و متجاوبة مع كافة الأجهزة،
+                        لتحقق أفضل تجربة مستخدم.
+                    </div>
+                </div>
+            </div>
+
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon motion_graphics">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">إنتاج الفيديو</div>
+                    <div class="srv_details">فريقنا يصنع رسوماً متحركة وينتج فيديوهات تلهم العمل وتروي القصة الحقيقية
+                        عنكم، حقق الوصول الأفضل!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="srv_row">
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon development">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">تطوير وبرمجة الويب</div>
+                    <div class="srv_details">بناء وتطوير مواقع إنترنت ديناميكية عالية الأداء، وتقديم خدمات زبائننا
+                        بمستوى احترافي من التقنية والتقدو
+                    </div>
+                </div>
+            </div>
+
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon digital_marketing">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">التسويق الرقمي</div>
+                    <div class="srv_details">We hand craft various design sets from scratch. We present, iterate and
+                        collaborate with you until we finalize the design.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="srv_row">
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon branding">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">الهوية البصرية</div>
+                    <div class="srv_details">تصميم هويتكم المرئية واعطاءها اللمسة التي تظل عالقة في أذهان الناس.وجعلها
+                        قوية لتحقيق النجاح.
+                    </div>
+                </div>
+            </div>
+
+            <div class="srv_box">
+                <div class="srv_data">
+                    <div class="srv_icon hosting">
+                        <span class="srv_icon_normal"></span>
+                        <span class="srv_icon_hover"></span>
+                    </div>
+                    <div class="srv_title">الاستضافة والسيرفرات</div>
+                    <div class="srv_details">يقود فريقنا عمليات ادارة السيرفرات واعدادها وتأجيرها لتصبح البيت الآمن
+                        والاكثر تلبية لاحتياجات بياناتك على شبكة الانترنت.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="section full_bg" id="projects">
+
+        <div class="mobile full_bg">
+
+            <div class="m_projects">
+                <a class="_y" href="view/1" target="_blank" style="background-image: url(structure/projects/covers/pal_day.png);"></a>
+                <a class="_y" href="view/2" target="_blank" style="background-image: url(structure/projects/covers/khbr.png);"></a>
+                <a class="_y" href="view/3" target="_blank" style="background-image: url(structure/projects/covers/fajer.png);"></a>
+                <a class="_y" href="view/4" target="_blank" style="background-image: url(structure/projects/covers/suar.png);"></a>
+                <a class="_y" href="view/5" target="_blank" style="background-image: url(structure/projects/covers/sawa.png);"></a>
+                <a class="_y" href="view/6" target="_blank" style="background-image: url(structure/projects/covers/human.png);"></a>
+                <a class="_y" href="view/7" target="_blank" style="background-image: url(structure/projects/covers/design_motion.png);"></a>
+                <a class="_y" href="view/8" target="_blank" style="background-image: url(structure/projects/covers/safe.png);"></a>
+
+            </div>
+
+        </div>
+
+        <div class="desktop full_bg">
+
+            <div class="fk_boxes full_bg">
+                <div class="fk_box" style="background-image: url(structure/projects/covers/pal_day.png);">
+                    <h2 class="proj-title">موقع فلسطين اليوم</h2>
+                    <a href="https://paltoday.ps/ar/" target="_blank" class="link website"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/khbr.png);">
+                    <h2 class="proj-title">وكالة خبر الفلسطينية</h2>
+                    <a href="https://khbrpress.ps/" target="_blank" class="link website"><i></i></a>
+                    <a href="https://www.behance.net/gallery/53525397/khabar-website" target="_blank" class="link behance"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/fajer.png);">
+                    <h2 class="proj-title">تلفزيون الفجر الجديد</h2>
+                    <a href="http://alfajertv.com/" target="_blank" class="link website"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/suar.png);">
+                    <h2 class="proj-title">وكالة سوار فلسطين</h2>
+                    <a href="http://suarapalestina.com/" target="_blank" class="link website"><i></i></a>
+                    <a href="https://www.behance.net/gallery/58498127/Suarapalestina-Website" target="_blank" class="link behance"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/sawa.png);">
+                    <h2 class="proj-title">وكالة سوا</h2>
+                    <a href="http://palsawa.com/" target="_blank" class="link website"><i></i></a>
+                    <a href="https://www.behance.net/gallery/61665661/palsawa" target="_blank" class="link behance"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/human.png);">
+                    <h2 class="proj-title">بوابة الإنسانية</h2>
+                    <a href="http://www.humanitygate.com/" target="_blank" class="link website"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/design_motion.png);">
+                    <a href="https://www.behance.net/gallery/67732947/Abu-ghazalah-foundation-video" target="_blank" class="link behance"><i></i></a>
+                </div>
+                <div class="fk_box" style="background-image: url(structure/projects/covers/safe.png);">
+                    <a href="https://www.behance.net/gallery/55114463/Saferoad_social-media" target="_blank" class="link behance"><i></i></a>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <div class="section full_bg" id="o2cms">
+
+        <div class="o2_container full_bg">
+
+            <div class="o2_intro">
+
+                <div class="o2_intro_bg layer" data-depth="0.13"></div>
+
+                <div class="o2_head">
+
+                    <div class="o2_logo _y _animate">
+                        <img src="structure/assist/o2_logo_fix.png" class="img_fix" alt="">
+                    </div>
+
+                    <h1 class="_x _animate">إدارة <strong>فعالة</strong> لمواقع الإنترنت</h1>
+
+                    <h2 class="_rx _animate">نظام إدارة المحتوى الأكثر ثقة!</h2>
+
+                </div>
+
+                <img src="structure/assist/o2_bg_fix.png" class="img_fix" alt="">
+
+                <div class="o2_browser_set _y _animate" style="margin-left: -21.5055px;">
+                    <div class="o2_browser">
+                        <img src="structure/assist/o2_browser_fix.png" class="img_fix" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="o2_info">
+                <h1 class="_x _animate">نظام إدارة محتوى المواقع الإلكترونية أكسجين ..</h1>
+                <p class="_rx _animate">برمجية طوّرت وبنيت بالكامل على يد فريق العمل في شركة أطياف لتلبي غايات بناء المواقع الإلكترونية الإحترافية و الأكثر استقراراً وتطوراً ..</p>
+                <p class="_rx _animate">تعتبر برمجية إدارة المحتوى المحرك الرئيس لتشغيل الموقع الإلكتروني فعليه تبنى كافة الخصائص للعرض و التحكم في الموقع الإلكتروني و تتيح الإدارة الفعالة لكل الصفحات و التفاعل مع الجمهور</p>
+                <p class="_rx _animate">ظهرت أكسجين CMS للمرة الأولى في العام ٢٠٠٧ وحصلت على تحديثات وتطويرات جذرية كل عام .. لتخدم البرمجية بنسخها المخصصة والمتعددة : 
+مواقع الأخبار، مواقع المؤسسات الغير ربحية، المواقع الثقافية ، المواقع الرسمية، واجهات الشركات ، المدونات الشخصية …</p>
+
+                <div class="o2_data">
+
+                    <div class="o2_features">
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>فعالية التحكم</h1>
+                            <p>إن كان نشاطك فردي أو جماعي أكسجين توفر لك لوحة تحكم تلبي احتياجات منظومة عملك، للإدارة بسهولة وكفاءة وبنتاج خبرات وتغذية راجعة لكبار المحررين وخبراء إدارة المواقع.</p>
+                        </div>
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>استقرار الأداء</h1>
+                            <p>تم برمجة أكسجين على يد فريق متكامل الخبرات ومحترف، لتشغيل كبريات المواقع ولتتعرض لكل الامتحانات التي تجعل منها نظام إدارة موثوق ومستقر لحفظ البيانات وعرضها دون أي فقد أو تكاليف إضافية.</p>
+                        </div>
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>حرية التصور</h1>
+                            <p>تتمكن برمجية أكسين من التكيف وتحويل افكار عرض الوسائط والتفاعل مع الجمهور إلى واقع بدون أي حدود !</p>
+                        </div>
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>التكاملية مع وسائل الاعلام الرقمي</h1>
+                            <p>ضبط إحترافي مع محركات البحث SEO؟ علاقة جيدة بوسائل التواصل الاجتماعي SMM .. من أهم عناصر نجاح المواقع الإلكترونية، توفرها أكسجين بدون أي مجهود إضافي فهي مضبوطة إحترافياً لتلبي غايات الانتشار!</p>
+                        </div>
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>تكلفة التشغيل والبناء</h1>
+                            <p>إدفع لمرة واحدة واحصل على كل شيء.. نسخة من منظومة أكسجين مخصصة لنطاق عملك ستحتوي على ما تفكر به وما طوّر من اجل مجال عملك .. بأقل التكاليف ستحصل على نسخة متطورة وتلبي كل طموحاتك دون الحاجة لمصروفات دورية مرهقة..</p>
+                        </div>
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>الحماية</h1>
+                            <p>صفر مشاكل أمنية .. ولا ثغرات .. الوصول لكل العالم بدون قلق من أي تحديات أمن معلوماتية.</p>
+                        </div>
+
+                        <div class="o2_block _x _animate">
+                            <h1><i></i>الدعم الفني</h1>
+                            <p>فريق أطياف، متكامل الخبرات التقنية، وبمنظومة عمل مستعدة لاستقبال طلبات الدعم على مدار الساعة</p>
+                        </div>
+
+                        <div style="width:100%;clear:both;min-height:1px"></div>
+                        <h1 class="_x _animate" style="text-align:center;margin-bottom: 8px">ماذا تنتظر ؟</h1>
+                <p class="_rx _animate" style="text-align:center;">موقعك الإلكتروني يستحق أن يكون ناجحاً ومبنياً على منظومة موثوقة<br>
+تواصل معنا و إحصل على موقعك الإلكتروني الخاص بك كلياً الآن .. ! </p>
+                        <div style="width:100%;clear:both;min-height:1px"></div>
+
+                        <div style="width: 100%;text-align: center;margin-bottom: 40px;">
+                          <!-- <a href="javascript:void(0);" class="o2_button _y _animate">
+                            <i></i>
+                            <span>LIVE PREVIEW</span>
+                          </a> -->
+                          <a href="https://console.atyaf.co/submitticket.php?step=2&amp;deptid=1" class="o2_button _y _animate">
+                            <i></i>
+                            <span>اطلبه الآن</span>
+                          </a>
+                        </div>
+
+                    </div>
+
+                    <div class="o2_scr _x _animate">
+                        <img src="structure/assist/o2_scr.png" alt="O2 CMS By Atyaf">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="section full_bg" id="gallery">
+
+        <div class="g_main full_bg">
+
+            <div class="flex_set">
+
+                <div class="flex_content">
+
+                    <div class="g_head">
+
+                        <h1 class="_h">هؤلاء نحن</h1>
+
+                        <div class="g_para_set _h">
+                            <p><span>فريق مُحب</span> <span>حرفية متكاملة</span></p>
+                            <p><span>الجنون</span> <span>مصدر الإلهام</span></p>
+                            <p><span>في المكتب</span> <span> ذكريآت</span></p>
+                            <p><span>المجتمع </span> <span> حاضنة ونشاط</span></p>
+                        </div>
+
+                        <a href="https://www.instagram.com/atyafco" class="g_icon _h" target="_blank">
+                            <i class="full_bg"></i>
+                            <figure class="chart" data-percent="75">
+                                <svg width="140" height="140">
+                                    <circle class="outer" cx="70" cy="70" r="60" transform="rotate(-70, 70, 70)"></circle>
+                                </svg>
+                            </figure>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="g_team_bg full_bg _h">
+                <i class="full_bg" style="background-image: url(structure/assist/team_bg.jpg);"></i>
+            </div>
+
+        </div>
+
+                <div class="g_photos_set">
+
+            <div class="g_photos" style="margin-top: 720px;">
+                <div class="g_photos_row"></div>            </div>
+        </div>
+
+    </div>
+<div class="section full_bg" id="startProject">
+
+    <div class="form_wrap">
+
+        <div class="form_set">
+            <h1>لنبدأ <strong>في بناء</strong> مشروعكم</h1>
+            <p>ضع تفاصيل طلبكم، سنراجعها ونجري تواصلنا معكم سريعاً</p>
+
+            <div class="form">
+
+                <form action="#" method="get" id="projectForm" autocomplete="off">
+
+                    <div class="form_block">
+
+                        <div class="block_head">
+                            <i>1</i>
+                            <span>بيانات الاتصال</span>
+                        </div>
+
+                        <div class="form_row">
+                            <div class="form_input required">
+                                <label for="">الاسم الشخصي</label>
+                                <input type="text" name="name" required="">
+                            </div>
+                            <div class="form_input required">
+                                <label for="">البريد الإلكتروني</label>
+                                <input type="email" name="email" required="">
+                            </div>
+                        </div>
+
+                        <div class="form_row">
+                            <div class="form_input">
+                                <label for="">رقم الهاتف</label>
+                                <input type="phone" name="phone">
+                            </div>
+                            <div class="form_input">
+                                <label for="">المؤسسة / المنظمة / الفريق</label>
+                                <input type="text" name="company">
+                            </div>
+                        </div>
+
+                        <div class="form_row">
+                            <div class="form_input wide">
+                                <span class="label_role">سقف الميزانية</span>
+                                <div class="range_set ui-slider ui-corner-all ui-slider-horizontal ui-widget ui-widget-content">
+                                <div class="ui-slider-range ui-corner-all ui-widget-header ui-slider-range-min" style="width: 3.44828%;"></div><span tabindex="0" class="ui-slider-handle ui-corner-all ui-state-default" style="left: 3.44828%;"></span></div>
+                                <div class="range">$<span id="getRange">2</span>,000</div>
+                                <input type="hidden" name="budget" id="budgetValue" value="">
+                            </div>
+                        </div>
+
+                        <div class="form_row">
+                            <div class="form_input wide long required">
+                                <label for="">تفاصيل المشروع</label>
+                                <textarea name="details" required=""></textarea>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="form_block">
+
+                        <div class="block_head">
+                            <i>2</i>
+                            <span>ما الذي تحتاجه</span>
+                            <input type="hidden" name="project_type" id="getService">
+                        </div>
+
+                        <div class="srvs_block">
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon app_design"></div>
+                                    <div class="srvs_title">تطوير تطبيق موبايل</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon web_design"></div>
+                                    <div class="srvs_title">تصميم صفحات إنترنت</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon development"></div>
+                                    <div class="srvs_title">برمجة و تطوير</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon branding"></div>
+                                    <div class="srvs_title">هوية بصرية</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon graphic_design"></div>
+                                    <div class="srvs_title">أعمال التصميم الجرافيكي</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon motion_graphics"></div>
+                                    <div class="srvs_title">إنتاج فيديو</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon digital_marketing"></div>
+                                    <div class="srvs_title">التسويق الرقمي</div>
+                                </div>
+                            </div>
+
+                            <div class="srvs_box_set">
+                                <div class="srvs_box">
+                                    <div class="srvs_icon hosting"></div>
+                                    <div class="srvs_title">استضافة موقع</div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="btn submit_btn" id="submitProject">
+                        <i></i>
+                        <span>أرسل طلبك</span>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="section full_bg" id="contact">
+
+    <div class="form_wrap">
+
+        <div class="form_set">
+            <h1>أهلا بتواصلكم دوما</h1>
+            <p>تواصل معنا للحصول على الاستشارات والاستفسارات وعروض السعر والدعم الفني</p>
+
+            <div class="form_heading">
+                <div class="form_h">
+                    <i class="address"></i>
+                    <div class="h_text">
+                        <strong>العنوان</strong>
+                        <span>سلطنة عمان</span>
+                        <span>مسقط - شارع الغبرة</span>
+                        <span>أفينيو مول - 101</span>
+
+                    </div>
+                </div>
+                
+                <div class="form_h">
+                    <i class="address"></i>
+                    <div class="h_text">
+                        <strong>العنوان</strong>
+                        <span>فلسطين</span>
+                        <span>غزة- الرمال- ش. البنك العربي</span>
+                        <span>عمارة الكنز الذهبي - ط٤</span>
+                    </div>
+                </div>
+
+                <div class="form_h">
+                    <i class="phone"></i>
+                    <div class="h_text">
+                        <strong>الهاتف - سلطنة عمان</strong>
+                        <span style="display: block;direction: ltr;">+96879667771</span>
+                    </div>
+                </div>
+                <div class="form_h">
+                    <i class="phone"></i>
+                    <div class="h_text">
+                        <strong>الهاتف - فلسطين</strong>
+                        <span style="display: block;direction: ltr;">+970599995841</span>
+                    </div>
+                </div>
+                <div class="form_h">
+                    <i class="time"></i>
+                    <div class="h_text">
+                        <strong>مواعيد العمل</strong>
+                        <span>9:00 - 18:00</span>
+                        <span>الأحد - الخميس</span>
+                    </div>
+                </div>
+                <div class="form_h">
+                    <i class="email"></i>
+                    <div class="h_text">
+                        <strong>الإيميل</strong>
+                        <span>info@atyaf.co</span>
+                    </div>
+                </div>
+                <div class="form_h">
+                    <i class="whatsapp"></i>
+                    <div class="h_text">
+                        <strong>واتساب - تركيا</strong>
+                        <span style="display: block;direction: ltr;">+905010077770</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form">
+
+                <form action="#" method="get" id="contactForm" autocomplete="off">
+
+                    <div class="form_block">
+
+                        <div class="form_row">
+                            <div class="form_input required">
+                                <label for="">الإسم</label>
+                                <input type="text" name="name">
+                            </div>
+                            <div class="form_input required">
+                                <label for="">البريد الإلكتروني</label>
+                                <input type="email" name="email">
+                            </div>
+                        </div>
+
+                        <div class="form_row">
+                            <div class="form_input">
+                                <label for="">رقم الهاتف</label>
+                                <input type="phone" name="phone">
+                            </div>
+                            <div class="form_input">
+                                <label for="">المؤسسة / الشركة</label>
+                                <input type="text" name="company">
+                            </div>
+                        </div>
+
+                        <div class="form_row">
+                            <div class="form_input wide long required">
+                                <label for="">الرسالة</label>
+                                <textarea name="message"></textarea>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="btn submit_btn" id="sendMessage">
+                        <i></i>
+                        <span>إرسال</span>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<input id="selectedService" type="text" hidden="" value="">
+
+<div data-id="startProject" class="_x link"></div>
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+<script src="js/notify.min.js"></script>
+<script>
+    $(document).ready(function () {
+
+        var url = window.location.href + '';
+        url = url.split('#!')[1];
+        if (url == 'contact') {
+            $('a[data-id="contact"]').trigger('click');
+        }
+        var valid = function (formSelector) {
+            var projectForm = $(formSelector).find('.form_input.required').find('input');
+            var result = true;
+            $.each(projectForm, function () {
+                var value = $(this).val();
+                if (!value || value.trim().length === 0) {
+                    result = false;
+                }
+            });
+            return result;
+        };
+
+        $('#sendMessage').on('click', function () {
+            $('#contactForm').trigger('submit');
+        });
+        $('#submitProject').on('click', function () {
+            $('#projectForm').trigger('submit');
+        });
+
+        $('#contactForm').on('submit', function (e) {
+            console.log('her');
+            e.preventDefault();
+            var data = $(this).serialize();
+            if (valid('#contactForm'))
+                $.ajax({
+                    url: 'php/contact.php',
+                    data: data,
+                    type: 'post',
+                    success: function (resp) {
+                        toastr.success('تمت العملية بنجاح', 'شكراً لتواصلك معنا');
+                    }
+                });
+            else
+                toastr.error('تأكد من تعبئة الخانات المطلوبة', 'حدث خطأ');
+
+
+        });
+
+        $('#projectForm').on('submit', function (e) {
+            e.preventDefault();
+
+            var needs = '';
+
+            $.each($('.srvs_box.selected'), function () {
+                var selected = $(this).find('.srvs_title');
+                if (selected) {
+                    needs += selected.text() + ',';
+                }
+            });
+
+            $('#getService').val(needs);
+
+            var data = $(this).serialize();
+
+
+            if (valid('#projectForm') && needs.trim() !== '')
+                $.ajax({
+                    url: 'php/project.php',
+                    type: 'post',
+                    data: data,
+                    success: function (resp) {
+                        toastr.success('تمت العملية بنجاح', 'شكراً لتواصلك معنا');
+                    }
+                });
+            else
+                toastr.error('تأكد من تعبئة الخانات المطلوبة', 'حدث خطأ');
+
+        });
+
+        $('.srv_box').on('click', function () {
+            var i = ($(this).find('.srv_icon').first()).attr('class');
+            i = i.split(' ')[1];
+            $('div[data-id="startProject"]').trigger('click');
+            var ico = $('.srvs_icon.' + i);
+            ico.parent().addClass('selected');
+        });
+    });
+
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-58207241-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<!-- Load Facebook SDK for JavaScript -->
+      <div id="fb-root"></div>
+      <script>
+        window.fbAsyncInit = function() {
+          FB.init({
+            xfbml            : true,
+            version          : 'v6.0'
+          });
+        };
+
+        (function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (d.getElementById(id)) return;
+        js = d.createElement(s); js.id = id;
+        js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';
+        fjs.parentNode.insertBefore(js, fjs);
+      }(document, 'script', 'facebook-jssdk'));</script>
+
+      <!-- Your customer chat code -->
+      <div class="fb-customerchat" attribution="setup_tool" page_id="403896026377917" theme_color="#0084ff" logged_in_greeting="مرحبا، كيف بإمكاننا مساعدتك؟" logged_out_greeting="مرحبا، كيف بإمكاننا مساعدتك؟">
+      </div>
+      
+
+</body></html>

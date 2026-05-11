@@ -1,0 +1,13 @@
+/*!
+  * Atyaf - EN Stylesheet (c) 2016 Bahaa Samir <bahaasamir.me>
+*/
+@media (max-width: 480px) {
+  .social_box {
+    max-width: 248px; }
+
+  .social_box > a {
+    width: 33.33333%;
+    padding: 63px 0; }
+
+  .social_box > a:nth-child(3) {
+    display: none; } }
